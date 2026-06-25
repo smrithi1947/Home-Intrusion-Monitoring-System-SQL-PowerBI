@@ -1,0 +1,11 @@
+SensorID,UserID,SensorType,Location,Status
+1,1,"PIR Motion Sensor","Living Room",Active
+2,1,"Door Sensor","Main Door",Active
+3,2,"Window Sensor",Bedroom,Active
+4,2,"PIR Motion Sensor",Hall,Active
+5,3,"RFID Sensor","Main Gate",Active
+6,3,"Door Sensor","Back Door",Active
+7,4,"Smoke Sensor",Kitchen,Active
+8,5,"PIR Motion Sensor","Living Room",Active
+9,6,"Window Sensor",Bedroom,Active
+10,7,"Door Sensor","Main Door",Active
